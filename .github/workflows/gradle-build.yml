@@ -33,7 +33,7 @@ jobs:
         run: ./gradlew --no-daemon clean build
       - name: Upload coverage to Codecov
         if: (success() || failure()) && hashFiles('build/reports/jacoco/test/jacocoTestReport.xml') != ''
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: build/reports/jacoco/test/jacocoTestReport.xml
